@@ -63,7 +63,7 @@ Tasks in the same column may run in parallel:
 
 ## File-size budget
 
-Hard ceiling 200 lines per file. Soft target per file:
+Hard ceiling 200 lines per code file (Markdown is exempt). Soft target per file:
 
 | File | Soft target |
 |---|---|
@@ -77,6 +77,7 @@ Hard ceiling 200 lines per file. Soft target per file:
 | `src/styles/base.css` | ≤ 120 |
 | `src/styles/layout.css` | ≤ 120 |
 | `src/styles/components.css` | ≤ 180 |
+| `src/styles/sections.css` | ≤ 180 |
 | `src/styles/fab.css` | ≤ 80 |
 | `src/hooks/useScrollVisibility.ts` | ≤ 60 |
 
