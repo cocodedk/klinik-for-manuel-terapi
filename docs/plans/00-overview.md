@@ -10,7 +10,7 @@ pick up without reading any other plan. Read `docs/spec.md` and
 Before any of the numbered plans run, the repo root already contains:
 
 - `README.md` (with mermaid sitemap + external-resource flowchart)
-- `CLAUDE.md`, `CONTRIBUTING.md`, `SECURITY.md`, `LICENSE` (Apache-2.0)
+- `CLAUDE.md`, `CONTRIBUTING.md`, `SECURITY.md`, `LICENSE` (MITNC-1.0)
 - `.gitignore`, `.gitattributes`
 - `.github/` — `CODEOWNERS`, `dependabot.yml`, `pull_request_template.md`,
   `ISSUE_TEMPLATE/`, `workflows/ci.yml`, `workflows/deploy-pages.yml`
