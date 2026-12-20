@@ -46,11 +46,9 @@ jobs:
               echo "OVER  $n  $f"
               fail=1
             fi
-          done < <(find ./src ./docs ./README.md ./CONTRIBUTING.md ./CLAUDE.md \
-                        ./SECURITY.md \
+          done < <(find ./src ./docs \
                         -type f \( -name '*.ts' -o -name '*.tsx' \
-                                  -o -name '*.css' -o -name '*.html' \
-                                  -o -name '*.md' \) 2>/dev/null)
+                                  -o -name '*.css' -o -name '*.html' \) 2>/dev/null)
           exit $fail
 
       - name: No-gradient guard

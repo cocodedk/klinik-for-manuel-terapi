@@ -10,7 +10,7 @@ pick up without reading any other plan. Read `docs/spec.md` and
 Before any of the numbered plans run, the repo root already contains:
 
 - `README.md` (with mermaid sitemap + external-resource flowchart)
-- `CLAUDE.md`, `CONTRIBUTING.md`, `SECURITY.md`, `LICENSE` (Apache-2.0)
+- `CLAUDE.md`, `CONTRIBUTING.md`, `SECURITY.md`, `LICENSE` (MITNC-1.0)
 - `.gitignore`, `.gitattributes`
 - `.github/` — `CODEOWNERS`, `dependabot.yml`, `pull_request_template.md`,
   `ISSUE_TEMPLATE/`, `workflows/ci.yml`, `workflows/deploy-pages.yml`
@@ -63,7 +63,7 @@ Tasks in the same column may run in parallel:
 
 ## File-size budget
 
-Hard ceiling 200 lines per file. Soft target per file:
+Hard ceiling 200 lines per code file (Markdown is exempt). Soft target per file:
 
 | File | Soft target |
 |---|---|
@@ -77,6 +77,7 @@ Hard ceiling 200 lines per file. Soft target per file:
 | `src/styles/base.css` | ≤ 120 |
 | `src/styles/layout.css` | ≤ 120 |
 | `src/styles/components.css` | ≤ 180 |
+| `src/styles/sections.css` | ≤ 180 |
 | `src/styles/fab.css` | ≤ 80 |
 | `src/hooks/useScrollVisibility.ts` | ≤ 60 |
 

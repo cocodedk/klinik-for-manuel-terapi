@@ -118,7 +118,7 @@ One-time setup after pushing the first commit:
 ├── CLAUDE.md                  ← agent conventions
 ├── CONTRIBUTING.md
 ├── SECURITY.md
-├── LICENSE                    ← Apache-2.0
+├── LICENSE                    ← MITNC-1.0
 └── README.md                  ← this file
 ```
 
@@ -129,7 +129,7 @@ Built by [Babak Bandpey](https://linkedin.com/in/babakbandpey) for
 
 ## License
 
-Apache-2.0 · © 2026 [Cocode](https://cocode.dk) · Created by
+MITNC-1.0 · © 2026 [Cocode](https://cocode.dk) · Created by
 [Babak Bandpey](https://linkedin.com/in/babakbandpey)
 
 ## Credits
