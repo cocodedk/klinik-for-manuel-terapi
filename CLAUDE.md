@@ -53,7 +53,7 @@ deployed to GitHub Pages at
 
 ## Coding conventions
 
-- [ ] **200-line maximum** per file. Extract before crossing.
+- [ ] **200-line maximum** per code file (Markdown is exempt). Extract before crossing.
 - [ ] TypeScript strict; no `any` without a comment that names the reason.
 - [ ] Plain class names; no CSS modules, no `clsx`, no styled-components.
 - [ ] Functional React, no classes.
@@ -66,7 +66,7 @@ deployed to GitHub Pages at
 ## Engineering principles
 
 ### File size
-Hard cap at 200 lines. Soft targets are listed in `docs/plans/00-overview.md`.
+Hard cap at 200 lines per code file; Markdown is exempt. Soft targets are listed in `docs/plans/00-overview.md`.
 
 ### DRY · SOLID · KISS · YAGNI
 Extract shared logic; one job per file/component; only build what the spec

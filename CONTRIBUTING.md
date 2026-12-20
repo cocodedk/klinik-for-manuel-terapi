@@ -42,7 +42,8 @@ this project; if it ever exceeds 30 s, switch to a lighter `pnpm lint`.
 - TypeScript strict mode is on. No `any` without a comment justifying it.
 - Functional React components only. No class components.
 - Plain CSS in `src/styles/`, no CSS-in-JS, no preprocessor.
-- One concept per file. Maximum **200 lines** — extract before growing past.
+- One concept per file. Maximum **200 lines** per code file (Markdown is exempt) —
+  extract before growing past.
 - No `linear-gradient`, `radial-gradient`, or `conic-gradient` anywhere in
   shipped CSS. Solid fills + shadows only (per the design system).
 - Mobile-first. Only `min-width` media queries. Test at 375 × 667 first.
@@ -76,7 +77,7 @@ Types: `feat`, `fix`, `chore`, `docs`, `style`, `refactor`, `test`, `ci`,
 ## Pull request checklist
 
 - [ ] Smoke check passes locally (`pnpm tsc --noEmit && pnpm build`).
-- [ ] Every touched file is ≤ 200 lines.
+- [ ] Every touched code file is ≤ 200 lines.
 - [ ] No new gradient declarations in CSS.
 - [ ] If copy changed, ran `/humanizer-da` (Danish) or `/humanizer`
       (English) over the edited strings.
